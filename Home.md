@@ -1,8 +1,7 @@
 Welcome to the nvim_config wiki!
 
-.zshrc
 
-```
+```.zshrc
 #
 # Executes commands at the start of an interactive session.
 #
