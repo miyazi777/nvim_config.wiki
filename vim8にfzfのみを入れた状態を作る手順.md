@@ -1,6 +1,8 @@
 ## 必要なソフトのインストール
+```
 brew install ripgrep
 brew install fzf
+```
 
 ## シェルに設定追加
 ### zshの場合
@@ -20,9 +22,10 @@ export FZF_DEFAULT_OPTS='--height 40% --reverse --border'
 ```
 
 ## vim-plugの設定
+```
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
-
+```
 
 
 
