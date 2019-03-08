@@ -3,14 +3,16 @@ brew install ripgrep
 brew install fzf
 
 ## シェルに設定追加
-```zshの場合
+### zshの場合
+```
 # fzf setting
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 export FZF_DEFAULT_COMMAND='rg --files --hidden --glob "!.git"'
 export FZF_DEFAULT_OPTS='--height 40% --reverse --border'
 ```
 
-```bashの場合
+### bashの場合
+```
 # fzf setting
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 export FZF_DEFAULT_COMMAND='rg --files --hidden --glob "!.git"'
